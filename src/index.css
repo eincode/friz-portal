@@ -21,4 +21,7 @@
   --color-destructive-fill: #d93a3a;
 
   --color-waiting: #fbbf24;
+
+  --font-display: "Inter", sans-serif;
+  --font-heading: "Montserrat", sans-serif;
 }

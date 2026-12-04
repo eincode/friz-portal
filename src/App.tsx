@@ -1,7 +1,9 @@
 function App() {
   return (
-    <div className="min-w-full min-h-screen bg-surface text-white flex items-center justify-center">
-      <h1 className="text-2xl">TEST</h1>
+    <div className="min-h-screen flex justify-center py-5">
+      <div className="w-7xl">
+        <h1 className="text-2xl">TEST</h1>
+      </div>
     </div>
   );
 }
